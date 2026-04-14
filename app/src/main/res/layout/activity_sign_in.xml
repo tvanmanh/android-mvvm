@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="viewmodel"
+            type="com.example.mvvvm.presentation.activity.signIn.SignInViewModel" />
+    </data>
+
+    <LinearLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/blue_main"
+        android:orientation="vertical"
+        android:paddingLeft="@dimen/d16_dp"
+        android:paddingRight="@dimen/d16_dp"
+        tools:context=".presentation.activity.signIn.SignInActivity">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/d75_dp"
+            android:layout_gravity="center"
+            android:fontFamily="@font/lato_bold"
+            android:textColor="@color/white"
+            android:textSize="@dimen/d35_sp"
+            android:text="MVVM"
+            />
+
+        <com.example.mvvvm.presentation.widget.input.EditTextCT
+            android:id="@+id/edtEmail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/d44_dp"
+            app:type="EMAIL_INPUT"
+            app:hint="Enter your email"
+            app:title="Email"
+            app:errorMessage="@{viewmodel.invalidEmailMessage}"
+            tools:visibility="visible"
+            />
+
+        <com.example.mvvvm.presentation.widget.input.EditTextCT
+            android:id="@+id/edtPassword"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/d20_dp"
+            app:hint="Enter your password"
+            app:title="Password"
+            app:type="PASSWORD_ACTION"
+            tools:visibility="visible" />
+
+        <com.example.mvvvm.presentation.widget.button.ButtonCT
+            android:id="@+id/btnSignIn"
+            android:layout_marginTop="@dimen/d25_dp"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/d44_dp"
+            android:text="SIGN IN"
+            />
+
+        <LinearLayout
+            android:layout_marginTop="@dimen/d20_dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/white"
+                android:textSize="@dimen/d16_sp"
+                android:fontFamily="@font/lato_regular"
+                android:text="Do you haven't have an account?" />
+            />
+            <TextView
+                android:id="@+id/tvSignUp"
+                android:layout_marginLeft="@dimen/d4_dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/white"
+                android:textSize="@dimen/d16_sp"
+                android:fontFamily="@font/lato_bold"
+                android:text=" Sign Up" />
+        </LinearLayout>
+
+    </LinearLayout>
+</layout>

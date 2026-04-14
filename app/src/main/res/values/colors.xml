@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- main   -->
+    <color name="colorPrimary">#3F51B5</color>
+    <color name="colorPrimaryDark">#303F9F</color>
+    <color name="colorAccent">#5B86E5</color>
+
+    <!--  Blue -->
+    <color name="blue_light">#5B86E5</color>
+    <color name="blue_state">#4A90E2</color>
+    <color name="blue_main">#5A86E5</color>
+
+    <!--white-->
+    <color name="white">#ffffff</color>
+    <color name="white_background_light">#EDEDED</color>
+    <color name="white_brown_main">#d4d4d4</color>
+    <color name="white_switch_uncheck">#d1d1d1</color>
+    <color name="white_gray_light">#bdbdbd</color>
+    <color name="white_alpha_0.5">#7fffffff</color>
+    <color name="white_offline">#959595</color>
+    <color name="white_gray">#808080</color>
+    <color name="white_dark">#4dffffff</color>
+    <color name="white_light">#33ffffff</color>
+
+    <color name="black_error_color">#7f000000</color>
+    <color name="black_light">#B3000000</color>
+    <color name="black">#000000</color>
+    <color name="black_line">#33000000</color>
+
+    <color name="red_color_cancel">#F02828</color>
+    <color name="red_error_color">#D0021B</color>
+
+    <color name="green_switch_checked">#4DD865</color>
+</resources>

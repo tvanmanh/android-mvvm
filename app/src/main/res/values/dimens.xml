@@ -1,0 +1,25 @@
+<resources>
+    <dimen name="d1_dp">1dp</dimen>
+    <dimen name="d2_dp">2dp</dimen>
+    <dimen name="d4_dp">4dp</dimen>
+    <dimen name="d5_dp">5dp</dimen>
+    <dimen name="d8_sp">8sp</dimen>
+    <dimen name="d10_dp">10dp</dimen>
+    <dimen name="d12_dp">12dp</dimen>
+    <dimen name="d15_dp">15dp</dimen>
+    <dimen name="d16_dp">16dp</dimen>
+    <dimen name="d18_dp">18dp</dimen>
+    <dimen name="d20_dp">20dp</dimen>
+    <dimen name="d25_dp">25dp</dimen>
+    <dimen name="d35_dp">35dp</dimen>
+    <dimen name="d44_dp">44dp</dimen>
+    <dimen name="d75_dp">75dp</dimen>
+
+    <!--    Text Size -->
+    <dimen name="d12_sp">12sp</dimen>
+    <dimen name="d15_sp">15sp</dimen>
+    <dimen name="d16_sp">16sp</dimen>
+    <dimen name="d18_sp">18sp</dimen>
+    <dimen name="d20_sp">20sp</dimen>
+    <dimen name="d35_sp">35sp</dimen>
+</resources>

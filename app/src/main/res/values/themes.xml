@@ -1,0 +1,24 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Mvvvm" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.Mvvvm" parent="Base.Theme.Mvvvm" />
+
+    <!-- Custom Input Text -->
+    <declare-styleable name="EditTextCT">
+        <attr name="type" format="enum">
+            <enum name="NORMAL" value="0" />
+            <enum name="EMAIL_ACTION" value="1" />
+            <enum name="EMAIL_INPUT" value="2" />
+            <enum name="PASSWORD_ACTION" value="3" />
+            <enum name="PASSWORD_INPUT" value="4" />
+            <enum name="PHONE" value="5" />
+        </attr>
+        <attr name="error_message" format="string" />
+        <attr name="title" format="string" />
+        <attr name="hint" format="string" />
+    </declare-styleable>
+</resources>

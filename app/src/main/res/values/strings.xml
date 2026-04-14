@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">mvvvm</string>
+
+    <string name="invalid_email">Invalid email</string>
+</resources>
